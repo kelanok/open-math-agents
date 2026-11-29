@@ -1,0 +1,10 @@
+__pycache__/
+*.olean
+*.ilean
+*.trace
+Tree.lean
+nodes
+G[0-9]*.lean
+Final.lean
+Complete.lean
+*.log
